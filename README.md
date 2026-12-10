@@ -14,7 +14,7 @@ Personal finance app that builds a spend ledger from uploaded receipts and bank 
 - LLM document extraction (images & PDFs) via OpenRouter, with an agent **eval suite**
 - `FastAPI` `SQLModel` `PostgreSQL` `Alembic` `React` `Vite` `shadcn/ui` `Docker`
 
-### [Vulnerability Dashboard](https://github.com/AnuragAmbekar741/handle-500-mb-data-on-fe) · [Live demo](https://kai-assessment-three.vercel.app)
+### [Vulnerability Dashboard](https://github.com/AnuragAmbekar741/vulnerability-dashboard) · [Live demo](https://kai-assessment-three.vercel.app)
 Explore ~236k container-security findings (500 MB raw data) smoothly in the browser.
 - Build-time preprocessing + IndexedDB hydration at runtime — no backend needed
 - Analytics, filterable findings table, side-by-side compare, per-CVE detail pages
