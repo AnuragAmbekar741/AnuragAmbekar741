@@ -9,5 +9,3 @@ Currently building:
 - [Kosh](https://github.com/AnuragAmbekar741/kosh) — talk to your money: a finance app built from your receipts and statements.
 
 Product engineer at Stamina.
-
-[portfolio](https://anurag-portfolio-tau-two.vercel.app)
